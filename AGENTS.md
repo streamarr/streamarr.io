@@ -92,8 +92,8 @@ changes come first when a task needs both.
 - Voice is plain and calm, in sentence case. Copy states what the product does and never invents
   users, testimonials, usage numbers or benchmarks, and it does not name or compare other media
   servers.
-- Use the terms in [`CONTEXT.md`](https://github.com/streamarr/streamarr-adr/blob/main/CONTEXT.md)
-  from `streamarr/streamarr-adr` (read `../streamarr-adr/CONTEXT.md` when that checkout exists).
+- Use the terms in [`GLOSSARY.md`](https://github.com/streamarr/streamarr-adr/blob/main/GLOSSARY.md)
+  from `streamarr/streamarr-adr` (read `../streamarr-adr/GLOSSARY.md` when that checkout exists).
   Settled decisions are recorded there as ADRs.
 
 ## Testing
